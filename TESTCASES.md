@@ -2,7 +2,7 @@
 
 ### Предусловия
 
-Находиться на главной странице сайта (avito-tech-internship-psi.vercel.app/issues).
+Находиться на главной странице сайта (`avito-tech-internship-psi.vercel.app/issues`).
 
 Название: Реализация новой версии API
 Описание: Крайне важный пункт задачи
@@ -37,7 +37,7 @@
 
 ### Предусловия
 
-Находиться на главной странице сайта (avito-tech-internship-psi.vercel.app/issues).
+Находиться на главной странице сайта (`avito-tech-internship-psi.vercel.app/issues`).
 
 ### Шаги
 
@@ -52,7 +52,7 @@
 
 ### Предусловия
 
-Находиться на главной странице сайта (avito-tech-internship-psi.vercel.app/issues).
+Находиться на главной странице сайта (`avito-tech-internship-psi.vercel.app/issues`).
 
 Название: Реализация новой версии API
 
@@ -69,7 +69,7 @@
 
 ### Предусловия
 
-Находиться на главной странице сайта (avito-tech-internship-psi.vercel.app/issues).
+Находиться на главной странице сайта (`avito-tech-internship-psi.vercel.app/issues`).
 
 ### Шаги
 
