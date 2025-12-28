@@ -1,5 +1,11 @@
-# avitoSelenium
-## Тестовое задание 2 для Авито
+# avitoSelenium Тестовое задание для Авито QA
+
+## Задание 1
+
+Был разобран скриншот [Bugs.png](https://github.com/avito-tech/tech-internship/blob/main/Tech%20Internships/QA/QA-trainee-assignment-autumn-2025/Bugs.png),
+Выявленные баги описаны в файле [Задание 1.md](Задание%201.md), объяснен выбор указанного приоритета багов.
+
+## Задание 2
 
 Тест кейсы представлены в файле [TESTCASES.md](TESTCASES.md). 
 На выявленные баги оформлены багрепорты в файле [BUGS.md](BUGS.md).
