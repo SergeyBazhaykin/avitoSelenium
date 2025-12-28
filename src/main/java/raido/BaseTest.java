@@ -16,8 +16,6 @@ public class BaseTest {
     public void setup() {
         driver = new ChromeDriver();
 
-        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
-
         driver.get("https://avito-tech-internship-psi.vercel.app");
 
         driver.manage().window().maximize();
