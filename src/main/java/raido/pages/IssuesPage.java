@@ -15,9 +15,9 @@ public class IssuesPage {
 
     private final By buttonCreateTaskLocator = By.xpath("//button[.//text()='Создать задачу']");
     private final By fieldFindLocator = By.xpath("//input[@placeholder='Поиск']");
-    private final By taskNameFieldLocator = By.xpath("//input[@id=':r7:']");
-    private final By taskDescriptionFieldLocator = By.xpath("//textarea[@id=':r8:']");
-    private final By taskDescriptionFieldParentLocator = By.xpath("//div[textarea[@id=':r8:']]");
+    private final By taskNameFieldLocator = By.xpath("//div[.//span[text()='Название']]//input");
+    private final By taskDescriptionFieldLocator = By.xpath("//div[label[text()='Описание']]//textarea");
+    private final By taskDescriptionFieldParentLocator = By.xpath("//div[label[text()='Описание']]");
     private final By taskProjectFieldLocator = By.xpath("//label[text()='Проект']/following-sibling::div[1]");
     private final By taskPriorityFieldLocator = By.xpath("//label[text()='Приоритет']/following-sibling::div[1]");
     private final By taskPersonFieldLocator = By.xpath("//label[text()='Исполнитель']/following-sibling::div[1]");
@@ -25,7 +25,7 @@ public class IssuesPage {
     private final By goBoardLocator = By.xpath("//a[.//text()='Перейти на доску']");
     private final By firstCardLocator = By.xpath("//div[contains(@class, 'MuiPaper-outlined')]");
     private final By interfaceCardLocator = By.xpath("//div[.//h5[contains(text(), 'Редактирование')]]");
-    private final By presentCardsTitleLocator = By.xpath("//div[contains(@class, 'MuiBox-root')]//h6");
+    private final By presentCardsTitleLocator = By.xpath("//h6");
     private final By openedCardProjectLocator = By.xpath("//label[contains(text(), 'Проект')]/following-sibling::div//div");
 
 
@@ -140,6 +140,7 @@ public class IssuesPage {
 
     @Step("Находим все заголовки карточек на странице")
     public List<WebElement> getAllPresentedCardsNamesOnIssuesPage() {
+        WaitUtils.waitForElementVisibility(driver, presentCardsTitleLocator, waitTimeInSeconds);
         return driver.findElements(presentCardsTitleLocator);
     }
 
